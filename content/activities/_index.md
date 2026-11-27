@@ -16,6 +16,9 @@ teaching:
     - title: "Curriculum Learning: Prospettive e Risultati nell'Addestramento di un LLM"
       student: Alice Bergonzini
       degree_program: MSc in Informatica Umanistica, Pisa
+    - title: "Modeling Reader Identification with an Unreliable Narrator: Leveraging \"Lolita\" Reviews as Linguistic Evidence"
+      student: Giulia Salvia
+      degree_program: Diploma di Licenza, Scuola Galileiana di Studi Superiori, Padova
 
 other_projects:
   - title: "DisCoTEX Shared Task"
